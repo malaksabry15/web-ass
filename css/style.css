@@ -1,0 +1,74 @@
+body{
+    background-color: black;
+    
+}
+p, h4 ,h2, h6, h5{
+    color: #5a8a6a;
+}
+.color-A3c4b0{
+    color: #A3C4B0;
+}
+.city{
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+}
+.menu span , nav li{
+    cursor: pointer;
+}
+.sidebar{
+    height: 100vh;
+    top:0;
+    bottom: 0;
+    color: aliceblue;
+    background-color: #0a1a10;
+    position: sticky;
+    left: 0;
+}
+.sidebar .logo span{
+    background-color: #22c55e;
+}
+.today , .today-week , .today-highlight , .sunrise ,.other-cities , nav , .favorite .box , .history .box{
+    background: linear-gradient(145deg,#102515 0% , #132b1a 100%);
+    
+}
+.today h2{
+    font-size: 4rem;
+    font-weight: 700;
+}
+.today i{
+    filter: drop-shadow(0 4px 20px rgba(34, 197, 94, 0.25));
+}
+.today p{
+    font-weight: 500;
+}
+.today-week .hour-card{
+    border: 1px solid rgba(34, 197, 94, 0.12);
+}
+.today-week .tomorrow{
+    border: 1px solid rgba(34, 197, 94, 0.12);
+}
+
+i{
+    color: white;
+}
+hr{
+    border: 1px solid #5a8a6a;
+}
+
+
+
+.today-highlight .box{
+    border: 1px solid rgba(34, 197, 94, 0.12);
+}
+
+.other-cities .box{
+    border: 1px solid rgba(34, 197, 94, 0.12);
+}
+
+
+.progress{
+    background: rgba(255, 255, 255, 0.05);
+}
+
+
+
